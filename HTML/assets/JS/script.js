@@ -32,7 +32,7 @@ function validaNome(){
     }
     else{
         txtNome.innerHTML="Nome válido"
-        txtNome.style.color="green"
+        txtNome.style.color=" rgb(0,255,100"
         nomeOk=true
     }
 }
@@ -43,7 +43,10 @@ function validaEmail(){
         txtEmail.style.color="red"
     }else{
         txtEmail.innerHTML="Email válido"
-        txtEmail.style.color="green"
+        txtEmail.style.color="rgb(0,255,100"
+
+
+
         emailOk=true
     }
 }
